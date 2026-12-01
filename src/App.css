@@ -1,0 +1,187 @@
+/* Header css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #1f2937;
+  color: white;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.navbar h1 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about img {
+  width: 45px;
+  height: 45px;
+  border: 1px solid white;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.brand {
+  text-decoration: none;
+  color: white;
+}
+
+.brand:hover {
+  color: #38bdf8;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.about img {
+  width: 45px;
+  height: 45px;
+  border: 1px solid white;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.about img:hover {
+  transform: scale(1.1);
+}
+/* articles */
+
+/* Article List */
+.article-list {
+  max-width: 750px;
+  margin: 50px auto;
+  padding: 0 25px;
+}
+
+/* Individual Article */
+.article {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.article h3 {
+  font-size: 23px;
+  margin-bottom: 8px;
+  color: #d63384;
+  cursor: pointer;
+}
+
+.article h3:hover {
+  text-decoration: underline;
+}
+
+.article small {
+  color: #777;
+  font-size: 13px;
+}
+
+.article p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .article-list {
+    margin: 30px auto;
+    padding: 0 18px;
+  }
+
+  .article h3 {
+    font-size: 20px;
+  }
+
+  .article p {
+    font-size: 15px;
+  }
+}
+
+/* Article links */
+.article h3 a {
+  color: #d63384;
+  text-decoration: none;
+}
+
+.article h3 a:hover {
+  text-decoration: underline;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #d63384;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* Full article reading page */
+.article-detail {
+  max-width: 750px;
+  margin: 60px auto;
+  padding: 0 25px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 35px;
+  color: #d63384;
+  text-decoration: none;
+}
+
+.article-detail h1 {
+  font-size: 36px;
+  line-height: 1.3;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.article-detail small {
+  color: #777;
+}
+
+.article-content {
+  margin-top: 35px;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #374151;
+  white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+  .article-detail {
+    margin: 35px auto;
+    padding: 0 18px;
+  }
+
+  .article-detail h1 {
+    font-size: 27px;
+  }
+
+  .article-content {
+    font-size: 16px;
+  }
+}
